@@ -1,0 +1,20 @@
+{
+  "cofre_base": {
+    "nome": "Meu-Cerebro-de-Engenharia",
+    "caminho": "C:/caminho/para/o/cofre"
+  },
+  "projetos": {
+    "app": {
+      "titulo": "Projeto que é um cofre do Obsidian",
+      "cofre": "nome-do-cofre-do-projeto",
+      "caminho": "C:/caminho/para/o/cofre-do-projeto",
+      "ignorar": ["node_modules", ".venv"]
+    },
+    "jogo": {
+      "titulo": "Projeto que é uma pasta comum (repositório)",
+      "caminho": "C:/caminho/para/o/repositorio",
+      "incluir": ["docs/", "CLAUDE.md"],
+      "ignorar": ["Library", "Temp", "Assets"]
+    }
+  }
+}
